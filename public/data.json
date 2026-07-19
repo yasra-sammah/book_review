@@ -1,0 +1,122 @@
+[
+    {
+      "id": 1,
+      "img": "https://covers.openlibrary.org/b/isbn/9780061120084-L.jpg",
+      "book_title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "hashtag": "#Classic",
+      "review_des": "To Kill a Mockingbird is a powerful and emotionally moving novel that explores themes of justice, prejudice, morality, and human compassion. Through the eyes of Scout Finch, readers witness the struggles of a small Southern town as her father, Atticus Finch, defends an innocent man accused of a crime he did not commit. The story combines unforgettable characters, meaningful life lessons, and a compelling narrative that continues to inspire readers around the world. Its timeless message about empathy and standing up for what is right has made it a beloved literary masterpiece for generations.",
+      "number_of_pages": 336,
+      "publiser": "J. B. Lippincott & Co.",
+      "year_of_publising": 1960,
+      "rating": 4.8
+    },
+    {
+      "id": 2,
+      "img": "https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg",
+      "book_title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "hashtag": "#Classic",
+      "review_des": "The Great Gatsby is a beautifully written novel that captures the glamour, ambition, and disappointment of the American Dream during the Roaring Twenties. Through the mysterious millionaire Jay Gatsby and his obsession with Daisy Buchanan, the story examines wealth, love, social status, and the emptiness that can lie beneath success. Fitzgerald's elegant prose and vivid imagery create an unforgettable portrait of an era filled with hope and illusion. The novel remains a classic because of its timeless exploration of human desires and the pursuit of unattainable dreams.",
+      "number_of_pages": 180,
+      "publiser": "Charles Scribner's Sons",
+      "year_of_publising": 1925,
+      "rating": 4.4
+    },
+    {
+      "id": 3,
+      "img": "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg",
+      "book_title": "1984",
+      "author": "George Orwell",
+      "hashtag": "#Dystopian",
+      "review_des": "1984 is a thought-provoking dystopian novel that presents a terrifying vision of a society controlled by surveillance, censorship, and propaganda. The story follows Winston Smith as he struggles against the oppressive rule of Big Brother and the Party. Orwell masterfully explores themes of freedom, truth, and individuality while warning readers about the dangers of unchecked political power. The novel's influence extends far beyond literature, shaping discussions about privacy, government control, and human rights. Its powerful message remains strikingly relevant in the modern world.",
+      "number_of_pages": 328,
+      "publiser": "Secker & Warburg",
+      "year_of_publising": 1949,
+      "rating": 4.7
+    },
+    {
+      "id": 4,
+      "img": "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg",
+      "book_title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "hashtag": "#Fantasy",
+      "review_des": "The Hobbit is an enchanting fantasy adventure that follows Bilbo Baggins on an unexpected journey filled with danger, friendship, and discovery. Alongside a group of dwarves and the wizard Gandalf, Bilbo faces trolls, goblins, dragons, and countless challenges that test his courage and resourcefulness. Tolkien's rich world-building and imaginative storytelling make Middle-earth come alive in vivid detail. The novel is both entertaining and inspiring, showing how ordinary individuals can achieve extraordinary things when they step beyond their comfort zones.",
+      "number_of_pages": 310,
+      "publiser": "George Allen & Unwin",
+      "year_of_publising": 1937,
+      "rating": 4.8
+    },
+    {
+      "id": 5,
+      "img": "https://covers.openlibrary.org/b/isbn/9780439708180-L.jpg",
+      "book_title": "Harry Potter and the Sorcerer's Stone",
+      "author": "J.K. Rowling",
+      "hashtag": "#Fantasy",
+      "review_des": "Harry Potter and the Sorcerer's Stone introduces readers to a magical world filled with wonder, friendship, and adventure. The story follows Harry as he discovers his true identity and begins his education at Hogwarts School of Witchcraft and Wizardry. Rowling creates a captivating universe with memorable characters, exciting mysteries, and valuable lessons about courage, loyalty, and self-belief. The novel appeals to readers of all ages and serves as the perfect beginning to one of the most successful fantasy series ever written.",
+      "number_of_pages": 309,
+      "publiser": "Bloomsbury",
+      "year_of_publising": 1997,
+      "rating": 4.9
+    },
+    {
+      "id": 6,
+      "img": "https://covers.openlibrary.org/b/isbn/9780140449136-L.jpg",
+      "book_title": "The Odyssey",
+      "author": "Homer",
+      "hashtag": "#Epic",
+      "review_des": "The Odyssey is one of the greatest works of ancient literature, chronicling the long and perilous journey of Odysseus as he attempts to return home after the Trojan War. Along the way, he encounters mythical creatures, powerful gods, and countless obstacles that test his intelligence and determination. The epic explores themes of heroism, loyalty, perseverance, and destiny while providing a fascinating glimpse into ancient Greek culture. Its enduring influence can be seen in literature, art, and storytelling traditions around the world.",
+      "number_of_pages": 541,
+      "publiser": "Penguin Classics",
+      "year_of_publising": 800,
+      "rating": 4.6
+    },
+    {
+      "id": 7,
+      "img": "https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg",
+      "book_title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "hashtag": "#Motivation",
+      "review_des": "The Alchemist is an inspiring novel about following one's dreams and discovering life's deeper purpose. Through the journey of Santiago, a young shepherd searching for hidden treasure, readers are encouraged to listen to their hearts and pursue their personal legends. Coelho's simple yet profound writing style delivers powerful lessons about faith, persistence, and self-discovery. The story resonates with people from all walks of life, making it one of the most widely read and cherished books in the world.",
+      "number_of_pages": 208,
+      "publiser": "HarperOne",
+      "year_of_publising": 1988,
+      "rating": 4.7
+    },
+    {
+      "id": 8,
+      "img": "https://covers.openlibrary.org/b/isbn/9780060850524-L.jpg",
+      "book_title": "Brave New World",
+      "author": "Aldous Huxley",
+      "hashtag": "#ScienceFiction",
+      "review_des": "Brave New World presents a futuristic society where technology, genetic engineering, and social conditioning have created a seemingly perfect world. However, beneath the surface lies a disturbing loss of individuality, freedom, and genuine human connection. Huxley's novel raises important questions about happiness, control, and the cost of sacrificing personal freedom for stability. Its thought-provoking themes and imaginative vision of the future have made it a cornerstone of dystopian literature and a book that continues to spark meaningful discussions.",
+      "number_of_pages": 311,
+      "publiser": "Chatto & Windus",
+      "year_of_publising": 1932,
+      "rating": 4.5
+    },
+    {
+      "id": 9,
+      "img": "https://covers.openlibrary.org/b/isbn/9780553380163-L.jpg",
+      "book_title": "A Brief History of Time",
+      "author": "Stephen Hawking",
+      "hashtag": "#Science",
+      "review_des": "A Brief History of Time introduces readers to some of the most fascinating concepts in modern physics and cosmology. Stephen Hawking explains complex ideas such as black holes, the Big Bang, time travel, and the nature of the universe in a way that is accessible to general readers. The book combines scientific insight with philosophical reflection, encouraging curiosity about the mysteries of existence. It remains one of the most influential popular science books ever published and continues to inspire new generations of learners.",
+      "number_of_pages": 256,
+      "publiser": "Bantam Books",
+      "year_of_publising": 1988,
+      "rating": 4.8
+    },
+    {
+      "id": 10,
+      "img": "https://covers.openlibrary.org/b/isbn/9781501128035-L.jpg",
+      "book_title": "It Ends with Us",
+      "author": "Colleen Hoover",
+      "hashtag": "#Romance",
+      "review_des": "It Ends with Us is an emotional and deeply personal novel that explores love, resilience, and the difficult choices people make in relationships. Through the story of Lily Bloom, readers experience a journey filled with hope, heartbreak, and self-discovery. Hoover handles sensitive topics with care while creating realistic characters whose struggles feel authentic and relatable. The novel has resonated with millions of readers because of its powerful message about strength, healing, and the importance of breaking harmful cycles.",
+      "number_of_pages": 376,
+      "publiser": "Atria Books",
+      "year_of_publising": 2016,
+      "rating": 4.7
+    }
+  ]

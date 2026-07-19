@@ -1,0 +1,5 @@
+.dotted-line{
+    border: none;
+    border-top: 2px dotted #ccc;
+    margin: 16px 0;
+  }
